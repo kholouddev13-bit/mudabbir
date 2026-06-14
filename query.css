@@ -1,0 +1,195 @@
+/*******TABLET (max 1024px) ********/
+@media (max-width: 1024px) {
+  .sidebar{
+    width: 200px;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .stat-value {
+    font-size: 20px;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .col-left, .col-right {
+    width: 100%;
+  }
+
+  .trans-table {
+    font-size: 12px;
+  }
+
+  .trans-table th,
+  .trans-table td {
+    padding: 8px 6px;
+  }
+}
+
+/****************** MOBILE (max 768px)************* */
+@media (max-width: 768px) {
+
+  .sidebar {
+    display: none;
+  }
+
+  
+  .main-content {
+    margin-right: 0;
+    padding: 12px;
+    padding-bottom: 80px; 
+  }
+
+
+  .topbar {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .topbar-center .logo-title {
+    font-size: 18px;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(3, minmax(140px, 1fr));
+    overflow-x: auto;
+    gap: 10px;
+    padding-bottom: 4px;
+  }
+
+  .stat-card {
+    min-width: 140px;
+  }
+
+  .stat-value {
+    font-size: 18px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+
+  
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  
+  .trans-table th:nth-child(3),
+  .trans-table td:nth-child(3) {
+    display: none; 
+  }
+
+  .trans-table {
+    font-size: 12px;
+  }
+
+  .trans-table th,
+  .trans-table td {
+    padding: 8px 5px;
+  }
+
+  .avatar-sm {
+    width: 30px;
+    height: 30px;
+  }
+
+  .icon-circle {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+
+  
+  .bar.green,
+  .bar.red {
+    width: 16px;
+  }
+
+  
+  .bills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  
+  .cards-list {
+    gap: 12px;
+  }
+
+  .pay-card {
+    min-height: 120px;
+  }
+
+ 
+  .activity-item {
+    padding: 10px;
+  }
+
+  
+  .cat-top {
+    gap: 8px;
+  }
+
+  .cat-remain {
+    font-size: 12px;
+  }
+
+  
+  .card-title {
+    font-size: 15px;
+  }
+
+  .topbar-center .logo-sub {
+    font-size: 10px;
+  }
+}
+
+/* ===== SMALL MOBILE (max 400px) ===== */
+@media (max-width: 400px) {
+  .main-content {
+    padding: 8px;
+    padding-bottom: 80px;
+  }
+
+  .stat-value {
+    font-size: 16px;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(3, minmax(110px, 1fr));
+  }
+
+  .stat-card {
+    min-width: 110px;
+    padding: 12px;
+  }
+
+  
+  .trans-table th:nth-child(2),
+  .trans-table td:nth-child(2) {
+    display: none;
+  }
+
+  .bills-total {
+    font-size: 26px;
+  }
+
+  .bud-big {
+    font-size: 18px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .card-title {
+    font-size: 14px;
+  }
+
+}
